@@ -1,0 +1,21 @@
+latent: cells
+backbone: gat_gnn
+num_layers: 9
+dropout_p: 0.0
+
+grid_size: 9
+relaxation: 1.0e-12
+num_samples: 10000
+gradient_estimator: rloo
+kl_weight: 1.0
+kl_free_bits: 1.0
+use_negatives: false
+
+optimiser: adamw
+lr: 0.001
+weight_decay: 0.0001
+batch_size: 5
+max_epochs: 500
+gradient_clip_val: 0.3
+gradient_clip_algorithm: norm
+seed: 0

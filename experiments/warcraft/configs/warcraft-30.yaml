@@ -1,0 +1,22 @@
+latent: cells
+backbone: mixture
+component_model: factorising
+weights: factorising
+n_components: 5
+hidden_sizes: [32, 16]
+num_workers: 64
+
+grid_size: 30
+relaxation: 1.0e-36
+num_samples: 20
+gradient_estimator: rloo
+kl_weight: 1.0
+
+optimiser: adamw
+lr: 0.005
+weight_decay: 0.05
+batch_size: 50
+max_epochs: 5
+gradient_clip_val: 0.3
+gradient_clip_algorithm: norm
+seed: 0

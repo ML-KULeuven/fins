@@ -1,0 +1,20 @@
+latent: cells
+backbone: gnn
+layer_type: sage
+num_layers: 3
+
+grid_size: 4
+relaxation: 1.0e-12
+num_samples: 1000
+gradient_estimator: rloo
+kl_weight: 1.0
+kl_free_bits: 1.0
+
+optimiser: adamw
+lr: 0.001
+weight_decay: 0.0001
+batch_size: 5
+max_epochs: 100
+gradient_clip_val: 0.3
+gradient_clip_algorithm: norm
+seed: 0

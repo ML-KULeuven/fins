@@ -1,0 +1,31 @@
+[project]
+name = "fins"
+version = "0.1.0"
+description = "Experiments for Approximate Bayesian inference with exchangeable distributions for neurosymbolic AI (NeurIPS 2026)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Lennert De Smet" }]
+requires-python = ">=3.12"
+dependencies = [
+    "certifi",
+    "einops>=0.8.2",
+    "lightning>=2.6.1",
+    "numpy",
+    "pydantic>=2.12.5",
+    "pyyaml",
+    "ray>=2.54.1",
+    "rebayes @ git+https://github.com/LennertDeSmet/rebayes@v0.2.5",
+    "torch==2.7.0",
+    "torch-geometric>=2.7.0",
+    "wandb",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.16.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
